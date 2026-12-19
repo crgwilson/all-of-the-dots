@@ -106,3 +106,44 @@ window#waybar {
   margin-left: 0px;
   padding: 5px 10px;
 }
+
+/* Tokyo Night tray dropdown */
+#tray menu {
+  background-color: #24283b;
+  color: #c0caf5;
+  border: 1px solid #3d59a1;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+#tray menu menuitem {
+  background-color: transparent;
+  color: #c0caf5;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+#tray menu menuitem:hover {
+  background-color: #3d59a1;
+  color: #c0caf5;
+}
+
+#tray menu menuitem:disabled {
+  color: #565f89;
+}
+
+#tray menu separator {
+  background-color: #414868;
+  min-height: 1px;
+  margin: 4px 8px;
+}
+
+tooltip {
+  background-color: #24283b;
+  border: 1px solid #3d59a1;
+  border-radius: 5px;
+}
+
+tooltip label {
+  color: #c0caf5;
+}
